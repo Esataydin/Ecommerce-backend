@@ -138,8 +138,8 @@ src/main/java/com/esataydin/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Esataydin/Spring-Ecommerce-API.git
-   cd Spring-Ecommerce-API
+   git clone https://github.com/Esataydin/Ecommerce-backend.git
+   cd Ecommerce-backend
    ```
 
 2. **Configure the database**
